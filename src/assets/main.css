@@ -1,0 +1,31 @@
+/* src/assets/main.css (import in main.ts: import './assets/main.css') */
+/* Global styles: .container, responsive, etc. */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #fff;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+/* Add all other global styles like .code--small { font-family: 'IBM Plex Mono', ... } */
+.code--small {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.875rem;
+  color: #666;
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .vertical-lines { display: none; }
+  .section-lines::before,
+  .section-lines::after { left: 20px; right: 20px; }
+  /* Adjust grids, fonts, etc. */
+}
